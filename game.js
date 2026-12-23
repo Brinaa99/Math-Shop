@@ -197,25 +197,25 @@
       id: 'apples',
       name: 'Fresh Apples',
       color: '#ef4444',
-      svg: `<svg viewBox="0 0 24 24" fill="#ef4444"><path d="M12 4c-1.5-1.5-3-2-5-2C4 2 2 4 2 7c0 4.5 5 10 10 13 5-3 10-8.5 10-13 0-3-2-5-5-5-2 0-3.5.5-5 2z"/><path d="M12 4V1" stroke="#16a34a" stroke-width="2" stroke-linecap="round"/></svg>`
+      svg: `<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 9c-4.5-2.5-10 0.5-10 7.5 0 6.2 4.5 11.5 8.2 11.5 1.1 0 1.5-.5 1.8-.5s.7.5 1.8.5c3.7 0 8.2-5.3 8.2-11.5C26 9.5 20.5 6.5 16 9z" fill="#ef4444" stroke="#991b1b" stroke-width="1.4"/><ellipse cx="11.5" cy="14" rx="2.2" ry="4" transform="rotate(-18 11.5 14)" fill="#fca5a5" opacity="0.7"/><path d="M16 9c0-2.5 1-4.5 2.5-5.5" stroke="#78350f" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M17 6.5c2.8-2 6-1 6.5 1.5-2.5 1.5-5.2 1-6.5-1.5z" fill="#22c55e" stroke="#15803d" stroke-width="1"/></svg>`
     },
     milk: {
       id: 'milk',
       name: 'Fresh Milk',
-      color: '#38bdf8',
-      svg: `<svg viewBox="0 0 24 24" fill="#38bdf8"><path d="M7 4h10v2H7V4zm1 3h8l1 14H7L8 7zm2 4h4v6h-4v-6z"/></svg>`
+      color: '#0284c7',
+      svg: `<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M10 6h12l2 5H8l2-5z" fill="#bae6fd" stroke="#0369a1" stroke-width="1.4" stroke-linejoin="round"/><rect x="8" y="11" width="16" height="17" rx="2" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/><rect x="8" y="15" width="16" height="7" fill="#38bdf8"/><path d="M16 15.8c1.6 1.8 2.4 3 2.4 4.1a2.4 2.4 0 1 1-4.8 0c0-1.1.8-2.3 2.4-4.1z" fill="#ffffff"/><rect x="11" y="3.5" width="10" height="2.8" rx="1" fill="#0284c7"/></svg>`
     },
     bread: {
       id: 'bread',
       name: 'Crusty Bread',
-      color: '#f59e0b',
-      svg: `<svg viewBox="0 0 24 24" fill="#f59e0b"><path d="M3 12c0-3.5 3.5-6 9-6s9 2.5 9 6c0 3-2 5-4 6H7c-2-1-4-3-4-6zm5-2v4m4-4v4m4-4v4" stroke="#78350f" stroke-width="1.5" stroke-linecap="round"/></svg>`
+      color: '#d97706',
+      svg: `<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M4 18c0-6 5-10 12-10s12 4 12 10c0 4-3 7-7 7H11c-4 0-7-3-7-7z" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><path d="M6.5 18.5c0-4.2 4-7.5 9.5-7.5s9.5 3.3 9.5 7.5" fill="#fbbf24" opacity="0.6"/><path d="M11 11.5l-2 5.5M16.5 10.5l-2 6M22 11.5l-2 5.5" stroke="#92400e" stroke-width="1.8" stroke-linecap="round"/></svg>`
     },
     cereal: {
       id: 'cereal',
       name: 'Crunchy Cereal',
-      color: '#a855f7',
-      svg: `<svg viewBox="0 0 24 24" fill="#a855f7"><path d="M5 4h14v16H5V4zm3 4h8v3H8V8zm2 5h4v4h-4v-4z"/></svg>`
+      color: '#ea580c',
+      svg: `<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="4" width="20" height="24" rx="2.5" fill="#f97316" stroke="#9a3412" stroke-width="1.5"/><rect x="8.5" y="7" width="15" height="5" rx="1.5" fill="#fef08a"/><path d="M10 19a6 5 0 0 0 12 0H10z" fill="#ffffff" stroke="#9a3412" stroke-width="1.2"/><circle cx="13" cy="17.5" r="1.5" fill="#facc15"/><circle cx="16" cy="16.8" r="1.5" fill="#fde047"/><circle cx="19" cy="17.5" r="1.5" fill="#facc15"/></svg>`
     }
   };
 
@@ -602,7 +602,7 @@
       let itemsHtml = '';
       const displayCount = isDone ? 8 : stockVal;
       for (let i = 0; i < displayCount; i++) {
-        itemsHtml += `<span class="picto-icon" style="width:18px;height:18px;">${prod.svg}</span>`;
+        itemsHtml += `<span class="picto-icon" style="width:26px;height:26px;">${prod.svg}</span>`;
       }
 
       const btnLabel = isDone ? 'RESTOCKED ✓' : `RESTOCK ${prod.name.toUpperCase()}`;
